@@ -1,7 +1,7 @@
-# HotCol Owner — GraphQL Backend
+# HostPilot Owner — GraphQL Backend
 
 Apollo GraphQL API that powers the **owner mobile app**. Owners oversee a
-portfolio of properties (cafés / hotels) that already live in the shared HotCol
+portfolio of properties (cafés / hotels) that already live in the shared HostPilot
 database (same DB used by `hotcol-user` and the `hotcol` Apex dashboard).
 
 It is **read-mostly oversight** plus a few **light actions**:
@@ -36,7 +36,7 @@ npm run dev                 # http://localhost:4001/graphql
 
 | Key | Purpose |
 | --- | --- |
-| `DATABASE_URL` | Shared HotCol database (MySQL/MariaDB) |
+| `DATABASE_URL` | Shared HostPilot database (MySQL/MariaDB) |
 | `JWT_Secret` | Must match the platform secret used for tokens |
 | `OWNER_JWT_EXPIRES_IN` | Owner session length (default `7d`) |
 | `PORT` | Defaults to `4001` (keep distinct from other backends) |

@@ -124,8 +124,8 @@ function tenantAccessState(tenantOwner, account) {
       accessBlocked: true,
       accessBlockReason:
         accountStatus === "banned"
-          ? "This property account is banned. Submit payment details if applicable and contact HotCol support for reactivation."
-          : "This property account is suspended. Submit payment details and contact HotCol support for reactivation.",
+          ? "This property account is banned. Submit payment details if applicable and contact HostPilot support for reactivation."
+          : "This property account is suspended. Submit payment details and contact HostPilot support for reactivation.",
     };
   }
 
@@ -136,9 +136,9 @@ function tenantAccessState(tenantOwner, account) {
       trial_expired:
         "The free trial has ended. Submit the setup payment for approval to restore access.",
       setup_pending:
-        "Setup payment approval is pending. Operations remain locked until HotCol verifies the payment.",
+        "Setup payment approval is pending. Operations remain locked until HostPilot verifies the payment.",
       pending_approval:
-        "A subscription payment is awaiting HotCol approval. Operations remain locked during verification.",
+        "A subscription payment is awaiting HostPilot approval. Operations remain locked during verification.",
       grace:
         "The subscription renewal is due. Submit payment for approval to restore operational access.",
       expired:

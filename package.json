@@ -1,7 +1,7 @@
 {
   "name": "hotcol-owner-backend",
   "version": "1.0.0",
-  "description": "Apollo GraphQL backend for the HotCol owner mobile app (portfolio oversight + light actions).",
+  "description": "Apollo GraphQL backend for the HostPilot owner mobile app (portfolio oversight + light actions).",
   "main": "index.js",
   "type": "module",
   "scripts": {

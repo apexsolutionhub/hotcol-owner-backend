@@ -10,7 +10,7 @@ import { prisma } from "./lib/prisma.js";
 function assertPrismaOwnerModel() {
   if (!prisma.owner_account?.findUnique) {
     throw new Error(
-      "[HotCol Owner API] Prisma client is out of date — owner_account is missing. Run `npm run prisma:generate` in BackEnd.",
+      "[HostPilot Owner API] Prisma client is out of date — owner_account is missing. Run `npm run prisma:generate` in BackEnd.",
     );
   }
 }
@@ -38,7 +38,7 @@ server.applyMiddleware({
 app.get("/health", (_req, res) => {
   res.status(200).json({
     status: "OK",
-    service: "HotCol Owner GraphQL API",
+    service: "HostPilot Owner GraphQL API",
     timestamp: new Date().toISOString(),
   });
 });
@@ -46,7 +46,7 @@ app.get("/health", (_req, res) => {
 app.get("/", (_req, res) => {
   res.status(200).json({
     status: "OK",
-    service: "HotCol Owner GraphQL API",
+    service: "HostPilot Owner GraphQL API",
     graphql: "/graphql",
     health: "/health",
   });
